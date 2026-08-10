@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Inicio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" id="navbar">
+        <div class="container-fluid" style="background-color: #afc4f4; padding: 10px; font-family: 'Roboto';">
+            <a class="navbar-brand" href="#">
+                <img src="img/Logo_EduNova.png" class="img-fluid" alt="Logo de EduNova"
+                    style="height: 60px; width: 60px; margin-right: 10px;">
+                <span id="logo-text">EduNova</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="Links">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item dropdown" id="Links">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Servicios
+                        </a>
+                        <ul class="dropdown-menu" id="Links">
+                            <li><a class="dropdown-item" href="servicio1.html">Tutorías Académicas</a></li>
+                            <li><a class="dropdown-item" href="servicio2.html">Cursos de Tecnología</a></li>
+                            <li><a class="dropdown-item" href="servicio3.html">Orientación Vocacional</a></li>
+                            <li><a class="dropdown-item" href="servicio4.html">Biblioteca Digital</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="servicios.html">Más información</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown" id="Links">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Más
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="eventos.html">Eventos</a></li>
+                            <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+                            <li><a class="dropdown-item" href="preguntas_frecuentes.html">Preguntas Frecuentes</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="d-flex gap-2" id="Cuenta">
+                    <a href="login.html" class="btn btn-login" id="Log-in">Iniciar sesión</a>
+                    <a href="registro.html" class="btn btn-register" id="Sign-up">Registrarse</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <br>
+    <section id="Contenido-1" class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-sm-10 col-md-8 col-lg-6">
+                <div class="login-card">
+                    <div class="text-center">
+                        <img src="img/Logo_EduNova.png" alt="Logo de EduNova" class="login-logo">
+                        <h1>
+                            Crear una cuenta
+                        </h1>
+                        <p>
+                            Forma parte de la comunidad EduNova
+                        </p>
+                    </div>
+                    <form>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="nombre" class="form-label">
+                                    Nombre
+                                </label>
+                                <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="apellido" class="form-label">
+                                    Apellido
+                                </label>
+                                <input type="text" class="form-control" id="apellido" placeholder="Tu apellido"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="correoRegistro" class="form-label">
+                                Correo electrónico
+                            </label>
+                            <input type="email" class="form-control" id="correoRegistro"
+                                placeholder="ejemplo@correo.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="passwordRegistro" class="form-label">
+                                Contraseña
+                            </label>
+                            <input type="password" class="form-control" id="passwordRegistro"
+                                placeholder="Crea una contraseña" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="confirmarPassword" class="form-label">
+                                Confirmar contraseña
+                            </label>
+                            <input type="password" class="form-control" id="confirmarPassword"
+                                placeholder="Repite tu contraseña" required>
+                        </div>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="terminos" required>
+                            <label class="form-check-label d-flex" for="terminos">
+                                Acepto los términos y condiciones.
+                            </label>
+                        </div>
+                        <button type="submit" class="btn login-submit w-100"> Crear cuenta</button>
+                    </form>
+                    <div class="text-center mt-4">
+                        <p>
+                            ¿Ya tienes una cuenta?
+                            <a href="login.html">Inicia sesión</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br>
+    <section id="footer" class="container-fluid">
+        <h3><strong>EduNova</strong></h3>
+        <p>
+            <strong>Educación de calidad para un futuro brillante.</strong>
+            <br><br>
+            &copy; 2026 <strong>EduNova</strong>. Todos los derechos reservados.
+        </p>
+    </section>
+</body>
+
+</html>

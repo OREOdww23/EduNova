@@ -4,6 +4,7 @@
 
 <head>
     <title>Inicio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -11,7 +12,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" id="navbar">
         <div class="container-fluid" style="background-color: #afc4f4; padding: 10px; font-family: 'Roboto';">
             <a class="navbar-brand" href="#">
                 <img src="img/Logo_EduNova.png" class="img-fluid" alt="Logo de EduNova"
@@ -24,22 +25,22 @@
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="Links">
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Inicio</a>
+                        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="nosotros.html">Nosotros</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+                        <a class="nav-link" href="contacto.html">Contacto</a>
                     </li>
-                    <li class="nav-item dropdown">
+                    <li class="nav-item dropdown" id="Links">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
                             Servicios
                         </a>
-                        <ul class="dropdown-menu">
+                        <ul class="dropdown-menu" id="Links">
                             <li><a class="dropdown-item" href="servicio1.html">Tutorías Académicas</a></li>
                             <li><a class="dropdown-item" href="servicio2.html">Cursos de Tecnología</a></li>
                             <li><a class="dropdown-item" href="servicio3.html">Orientación Vocacional</a></li>
@@ -50,7 +51,7 @@
                             <li><a class="dropdown-item" href="servicios.html">Más información</a></li>
                         </ul>
                     </li>
-                    <li class="nav-item dropdown">
+                    <li class="nav-item dropdown" id="Links">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
                             Más
@@ -63,15 +64,15 @@
                         </ul>
                     </li>
                 </ul>
-                <form class="d-flex" role="search">
-                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                    <button class="btn btn-outline-success" type="submit">Search</button>
-                </form>
+                <div class="d-flex gap-2" id="Cuenta">
+                    <a href="login.html" class="btn btn-login" id="Log-in">Iniciar sesión</a>
+                    <a href="registro.html" class="btn btn-register" id="Sign-up">Registrarse</a>
+                </div>
             </div>
         </div>
     </nav>
     <br>
-    <nav id="Contenido-1" class="container-fluid">
+    <section id="Contenido-1" class="container py-5">
         <img src="img/Estudiantes_EduNova.png" id="hero-image" class="img-fluid" alt="Imagen de estudiantes de EduNova">
         <h1 id="Título"><strong>Bienvenido a EduNova</strong></h1>
         <br>
@@ -79,15 +80,15 @@
         <br>
         <hr style="border: 2px solid #577394; width: 67%; margin: auto;">
         <br>
-        <h2><strong>[ <a href="servicios.html">Conoce nuestros servicios</a> ]</strong></h2>
-    </nav>
+        <h2><strong>[ <a href="servicios.html" id="Contenido-1-a">Conoce nuestros servicios</a> ]</strong></h2>
+    </section>
     <br>
-    <nav id="Contenido-2" class="container-fluid">
+    <section id="Contenido-2" class="container py-5">
         <h2 id="Título">
             <strong>
-            ¿Quiénes somos?
+                ¿Quiénes somos?
             </strong>
-        </h1>
+        </h2>
         <br>
         <p>
             En EduNova creemos que la educación es la base para construir un mejor futuro.
@@ -96,61 +97,65 @@
         </p>
         <br>
         <a href="nosotros.html">Leer más</a>
-    </nav>
+    </section>
     <br>
-    <nav id="Contenido-3" class="container-fluid">
-        <h2 id="Título">Nuestros servicios</h1>
+    <section id="Contenido-3" class="container py-5">
+        <h2 id="Título">Nuestros servicios</h2>
         <br>
         <div class="container-fluid text-center">
             <div class="row">
-                <div class="card col-xs-12 col-sm-6 col-lg-3">🧑‍🏫<a href="servicio1.html">Tutorias</a></div>
-                <div class="card col-xs-12 col-sm-6 col-lg-3">💻<a href="servicio2.html">Tecnología</a></div>
-                <div class="card col-xs-12 col-sm-6 col-lg-3">🎯<a href="servicio3.html">Orientacion</a></div>
-                <div class="card col-xs-12 col-sm-6 col-lg-3">📚<a href="servicio4.html">Biblioteca</a></div>
+                <div class="card col-12 col-md-6 col-lg-3">🧑‍🏫<a href="servicio1.html" id="Contenido-3-a">Tutorias</a>
+                </div>
+                <div class="card col-12 col-md-6 col-lg-3">💻<a href="servicio2.html" id="Contenido-3-a">Tecnología</a>
+                </div>
+                <div class="card col-12 col-md-6 col-lg-3">🎯<a href="servicio3.html" id="Contenido-3-a">Orientacion</a>
+                </div>
+                <div class="card col-12 col-md-6 col-lg-3">📚<a href="servicio4.html" id="Contenido-3-a">Biblioteca</a>
+                </div>
             </div>
         </div>
-    </nav>
+    </section>
     <br>
-    <nav id="Contenido-4" class="container-fluid">
+    <section id="Contenido-4" class="container py-5">
         <h2 id="Título">¿Por qué elegir EduNova?</h1>
-        <br>
-        <div class="row">
-            <div class="col-xs-12 col-sm-6 col-lg-3">
-                <strong>✔ </strong> Profesores capacitados
+            <br>
+            <div class="row">
+                <div class="col-xs-12 col-sm-6 col-lg-3">
+                    <strong>✔ </strong> Profesores capacitados
+                </div>
+                <br>
+                <div class="col-xs-12 col-sm-6 col-lg-3">
+                    <strong>✔ </strong> Educación de calidad
+                </div>
+                <br>
+                <div class="col-xs-12 col-sm-6 col-lg-3">
+                    <strong>✔ </strong> Ambiente seguro
+                </div>
+                <br>
+                <div class="col-xs-12 col-sm-6 col-lg-3">
+                    <strong>✔ </strong> Preparación para el Futuro
+                </div>
+                <br>
+                <div class="col-xs-12 col-sm-6 col-lg">
+                    <strong>✔ </strong> Formación Integral
+                </div>
+                <br>
+                <div class="col-xs-12 col-sm-6 col-lg">
+                    <strong>✔ </strong> Aprendizaje Innovador
+                </div>
             </div>
             <br>
-            <div class="col-xs-12 col-sm-6 col-lg-3">
-                <strong>✔ </strong> Educación de calidad
-            </div>
-            <br>
-            <div class="col-xs-12 col-sm-6 col-lg-3">
-                <strong>✔ </strong> Ambiente seguro
-            </div>
-            <br>
-            <div class="col-xs-12 col-sm-6 col-lg-3">
-                <strong>✔ </strong> Preparación para el Futuro
-            </div>
-            <br>
-            <div class="col-xs-12 col-sm-6 col-lg">
-                <strong>✔ </strong> Formación Integral
-            </div>
-            <br>
-            <div class="col-xs-12 col-sm-6 col-lg">
-                <strong>✔ </strong> Aprendizaje Innovador
-            </div>
-        </div>
-        <br>
-        <img src="img/Estudiante_EduNova_Like.png" alt="Estudiante-EduNova-Like" class="img-fluid">
-    </nav>
+            <img src="img/Estudiante_EduNova_Like.png" alt="Estudiante-EduNova-Like" class="img-fluid" id="Niño-Like">
+    </section>
     <br>
-    <nav id="footer" class="container-fluid">
+    <section id="footer" class="container-fluid">
         <h3><strong>EduNova</strong></h3>
         <p>
             <strong>Educación de calidad para un futuro brillante.</strong>
             <br><br>
             &copy; 2026 <strong>EduNova</strong>. Todos los derechos reservados.
         </p>
-    </nav>
+    </section>
 </body>
 
 </html>

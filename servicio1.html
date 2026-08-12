@@ -3,6 +3,7 @@
 
 <head>
     <title>Tutorías Académicas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -10,78 +11,172 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <body>
-            <nav class="navbar navbar-expand-lg bg-body-tertiary">
-            <div class="container-fluid" style="background-color: #afc4f4; padding: 10px; font-family: 'Roboto';">
-                <a class="navbar-brand" href="#">
-                    <img src="img/Logo_EduNova.png" class="img-fluid" alt="Logo de EduNova"
-                        style="height: 60px; width: 60px; margin-right: 10px;">
-                    <span id="logo-text">EduNova</span>
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                    aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">Inicio</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="nosotros.html">Nosotros</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false">
-                                Servicios
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="servicio1.html">Tutorías Académicas</a></li>
-                                <li><a class="dropdown-item" href="servicio2.html">Cursos de Tecnología</a></li>
-                                <li><a class="dropdown-item" href="servicio3.html">Orientación Vocacional</a></li>
-                                <li><a class="dropdown-item" href="servicio4.html">Biblioteca Digital</a></li>
-                                <li><hr class="dropdown-divider"></li>
-                                <li><a class="dropdown-item" href="servicios.html">Más información</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false">
-                                Más
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="eventos.html">Eventos</a></li>
-                                <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
-                                <li><a class="dropdown-item" href="preguntas_frecuentes.html">Preguntas Frecuentes</a>
-                                </li>
-                            </ul>
-                        </li>
-                    </ul>
-                    <form class="d-flex" role="search">
-                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                        <button class="btn btn-outline-success" type="submit">Search</button>
-                    </form>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" id="navbar">
+        <div class="container-fluid" style="background-color: #afc4f4; padding: 10px; font-family: 'Roboto';">
+            <a class="navbar-brand" href="#">
+                <img src="img/Logo_EduNova.png" class="img-fluid" alt="Logo de EduNova"
+                    style="height: 60px; width: 60px; margin-right: 10px;">
+                <span id="logo-text">EduNova</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="Links">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item dropdown" id="Links">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Servicios
+                        </a>
+                        <ul class="dropdown-menu" id="Links">
+                            <li><a class="dropdown-item" href="servicio1.html">Tutorías Académicas</a></li>
+                            <li><a class="dropdown-item" href="servicio2.html">Cursos de Tecnología</a></li>
+                            <li><a class="dropdown-item" href="servicio3.html">Orientación Vocacional</a></li>
+                            <li><a class="dropdown-item" href="servicio4.html">Biblioteca Digital</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="servicios.html">Más información</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown" id="Links">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Más
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="eventos.html">Eventos</a></li>
+                            <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+                            <li><a class="dropdown-item" href="preguntas_frecuentes.html">Preguntas Frecuentes</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="d-flex gap-2" id="Cuenta">
+                    <a href="login.html" class="btn btn-login" id="Log-in">Iniciar sesión</a>
+                    <a href="registro.html" class="btn btn-register" id="Sign-up">Registrarse</a>
                 </div>
             </div>
-        </nav>
-    <br><br>
-    <nav id="Contenido-1" class="container-fluid">
-        <h1>Tutorías Académicas</h1>
-        <br>
-        <p>Descubre cómo nuestras tutorías académicas pueden ayudarte a mejorar tu rendimiento estudiantil y alcanzar tus metas educativas.</p>
+        </div>
     </nav>
-    <br><br>
-    <nav id="footer">
+    <br>
+    <section id="Contenido-1" class="container py-5">
+        <img src="img/Tutorías_Académicas_EduNova.png" alt="Servicios" class="img-fluid" id="hero-image">
+        <h1 id="Título"><strong>Tutorías Académicas</strong></h1>
+        <br>
+        <p>Refuerza tus conocimientos con el apoyo de docentes capacitados y mejora tu 
+           rendimiento académico de manera personalizada.</p>
+    </section>
+    <br>
+    <section id="Descripción" class="container py-5">
+        <h2 id="Título">¿Qué son las Tutorías Académicas?</h2>
+        <p>
+            Las tutorías académicas son sesiones de apoyo diseñadas para ayudar a los estudiantes 
+            a comprender mejor los temas vistos en clase, resolver dudas y fortalecer sus 
+            habilidades en diferentes materias mediante un aprendizaje personalizado.
+        </p>
+    </section>
+    <br>
+    <section id="Contenido-2" class="container py-5">
+        <h2 id="Título">Materias Disponibles</h2>
+        <div class="row" id="servicios">
+            <div class="card card-body d-flex flex-column col-12 col-sm-6 col-lg-3">
+                <!--<img src="img/Logo_EduNova.png" class="card-img-top" alt="Logo">-->
+                <h1>📐 Matemáticas</h1>
+                <br>
+                <p>Aprende conceptos fundamentales y mejora tu razonamiento lógico con ejercicios prácticos.</p>
+            </div>
+            <div class="card card-body d-flex flex-column col-12 col-sm-6 col-lg-3">
+                <!--<img src="img/Logo_EduNova.png" class="card-img-top" alt="Logo">-->
+                <h1>📖 Lengua y Literatura</h1>
+                <br>
+                <p>Fortalece la comprensión lectora, la escritura y la comunicación.</p>
+            </div>
+            <div class="card card-body d-flex flex-column col-12 col-sm-6 col-lg-3">
+                <!--<img src="img/Logo_EduNova.png" class="card-img-top" alt="Logo">-->
+                <h1>🔬 Ciencias</h1>
+                <br>
+                <p>Comprende temas de biología, física y química mediante actividades dinámicas.</p>
+            </div>
+            <div class="card card-body d-flex flex-column col-12 col-sm-6 col-lg-3">
+                <!--<img src="img/Logo_EduNova.png" class="card-img-top" alt="Logo">-->
+                <h1>📈 Mejor rendimiento</h1>
+                <br>
+                <p>Desarrolla conocimientos sobre historia, geografía y ciudadanía.</p>
+            </div>
+        </div>
+    </section>
+    <br>
+    <section id="Contenido-3" class="container py-5">
+        <h2 id="Título">Beneficios</h2>
+        <div class="row">
+            <div class="card col">
+                <h1>📈 Mejor rendimiento</h1>
+                <p>Refuerza los conocimientos y mejora tus calificaciones.</p>
+            </div>
+            <div class="card col">
+                <h1>👨‍🏫 Atención personalizada</h1>
+                <p>Aprende a tu propio ritmo con el apoyo de docentes especializados.</p>
+            </div>
+            <div class="card col">
+                <h1>🎯 Mayor confianza</h1>
+                <p>Desarrolla seguridad para participar y resolver actividades escolares.</p>
+            </div>
+        </div>
+    </section>
+    <br>
+     <section id="Por-qué-elegir" class="container py-5">
+        <h2 id="Título"> ¿Cómo funcionan?</h2>
+        <div class="row">
+            <div class="card card-body d-flex flex-column col-12 col-sm-6 col-lg-3">
+                <h1>📝 1. Agenda una tutoría</h1>
+                <p>Selecciona el horario que mejor se adapte a ti.</p>
+            </div>
+            <div class="card card-body d-flex flex-column col-12 col-sm-6 col-lg-3">
+                <h1>👨‍🏫 2. Reúnete con el docente</h1>
+                <p>Participa en una sesión enfocada en tus necesidades.</p>
+            </div>
+            <div class="card card-body d-flex flex-column col-12 col-sm-6 col-lg-3">
+                <h1>💪 3. Practica</h1>
+                <p>Realiza ejercicios y actividades para reforzar lo aprendido.</p>
+            </div>
+            <div class="card card-body d-flex flex-column col-12 col-sm-6 col-lg-3">
+                <h1>🎓 4. Continúa aprendiendo</h1>
+                <p>Recibe seguimiento para alcanzar tus objetivos académicos.</p>
+            </div>
+        </div>
+    </section>
+    <br>
+    <section id="Contenido-4" class="container py-5">
+        <h2 id="Título">¿Necesitas apoyo académico?</h2>
+            <br>
+            <p>Nuestro equipo está listo para ayudarte a alcanzar tus metas educativas.</p>
+            <br>
+            <hr style="border: 2px solid #577394; width: 67%; margin: auto;">
+            <br>
+            <h2 id="Título"><strong><a href="contacto.html">Solicitar información</a></strong></h2>
+            <br>
+    </section>
+    <br>
+    <section id="footer">
         <h3><strong>EduNova</strong></h3>
         <p>
             <strong>Educación de calidad para un futuro brillante.</strong>
             <br><br>
             &copy; 2026 <strong>EduNova</strong>. Todos los derechos reservados.
         </p>
-    </nav>
+    </section>
 </body>
 
 </html>
